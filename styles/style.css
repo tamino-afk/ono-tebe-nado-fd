@@ -276,10 +276,6 @@
   padding: 0 50px;
 }
 
-.footer__contacts {
-align-self: start;
-}
-
 .footer__links-list {
   align-self: center;
   display: flex;
